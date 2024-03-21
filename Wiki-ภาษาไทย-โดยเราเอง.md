@@ -7,7 +7,9 @@
 * Close admin powershell window
 เพื่อปลดล็อกในการอ่าน-เขียนคำสั่งได้ รันครั้งเดียวจะไม่ถามอีกเลย 
 
-Path parameter 
+Path parameter
+***
+
 * $name = ตามตรงชื่อโฟลเดอร์ Main ที่คุณต้องการฝึกฝนโมเดล โดยให้ชื่อ subfolder เป็นแบบนี้ 5_name และเอาไฟล์รูปภาพที่ต้องการใส่ไว้ในนั้น
 * $postfix = ชื่อต่อท้ายไม่จำเป็น ไว้ใช้ในกรณีฝึกโมเดลไม่ต้องการทับกัน
 * $ckpt = ระบุตำแหน่งของโมเดล เช่น Stable-diffusion/models/model.ckpt หรือ .safetensors
