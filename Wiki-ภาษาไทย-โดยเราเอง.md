@@ -36,6 +36,10 @@
 * $save_every_n_steps = ให้โมเดลนี้ save ทุกๆกี่ steps 
 * $save_last_n_steps = ไม่ต้องสนใจ
 
+* $max_token_length = ระบุ 75/150/225 เป็นความยาวของ Token Text-Encoder ในการฝึก
+* $clip_skip = ระบุ clip ที่ใช้ในการฝึกฝนโดยอ้างอิงจากโมเดลหลักที่ใช้
+* $train_with = ระบุ 2 หากฝึก Unet และ TE พร้อมกัน โดย 1 คือ Unet 0 คือ TE
+
 ## State
 * $save_state = หากระบุ SD-scripts นั้นจะทำการเก็บพารามิเตอร์ทุกอย่างไว้ในไฟล์ 
 > ข้อดีคือความคลาดเคลื่อนจะน้อยหากฝึกฝนซ้ำเมื่อเทียบกับ network_weights
