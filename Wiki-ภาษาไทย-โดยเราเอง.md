@@ -47,3 +47,14 @@
 > ข้อเสียคือ จะใช้พื้นที่อย่างมาก 1.5GB ขึ้นไปต่อการ save ไว้
 * $resume = ระบุโฟลเดอร์ของ state เพื่อต้องการฝึกฝนซ้ำ [ต้องระบุ epochs ที่เหลือเช่นฝึกไป 7 คุณต้องลดเหลือ 3]
 
+## (optional) Custom training time
+* $desired_training_time = โดยหน่วยเป็นนาที หากคุณต้องการฝึกฝนเวลาที่กำหนดไว้ตั้งค่าอันนี้ได้
+* $gpu_training_speed = โดยใช้หน่วยเป็น 1it/s หรือ 1s/it ให้อ้างอิงตาม GPU ที่คุณทำได้ขณะนั้นเพื่อไปใช้อ้างอิงคำนวณเวลาถูกต้อง
+
+## Advanced variables
+* $network_module = กำหนด module ที่ใช้ในการฝึก เช่น lycoris.kohya or networks.lora networks.dylora networks.lora_fa 
+> ดั้งเดิมคือ networks.lora มาตรฐานฝึกฝนเร็วตั้งค่าไม่ยุ่งยาก
+* $network_args = เป็นพารามิเตอร์สำหรับ module นั้นๆให้อ่านเอกสารที่จะใช้ด้วย
+* $enable_args = หากใช้งาน network_args ควรตั้งเป็น 1
+
+## Preset optimizer
