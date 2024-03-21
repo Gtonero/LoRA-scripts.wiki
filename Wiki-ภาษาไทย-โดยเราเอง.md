@@ -17,14 +17,14 @@
 * $output_name = หากคุณต้องการแก้ไขชื่อก็แก้ในนี้ ไม่จำเป็นต้องสนใจ
 * $training_comment = ปัจจุบันยังใช้ไม่ได้ ยังไม่ได้ใส่ในคำสั่ง สคริป
 
-(optional) Additional paths
+## (optional) Additional paths
 * $enable_netowrk = หากคุณต้องการฝึกโมเดลต่อเช่น underfitting ตั้งค่านี้ไว้ 1 
 * $network_weights = ระบุโมเดล lora ที่ต้องการฝึกฝนซ้ำ
 * $dim_from_weights = ถ้าระบุ 1 จะลดขนาด block weight ที่สำคัญน้อยลงเพื่อให้มีที่ว่างข้อมูลยัดมากขึ้น แต่ถ้าเพิ่มขนาด dim เช่นก่อนหน้านี้ใช้ 16 เพิ่มเป็น 18 คุณควรใช้ 0 เพื่อปิดมัน
 * $reg_dir = ระบุโฟลเดอร์ที่ต้องการให้เป็นค่ากลาง จะลดความเป็น Style lora ลงไม่แนะนำให้ใช้ถ้าเทรน lora style 
 * $vae_path = ระบุ Model VAE อาจจะไม่จำเป็น
 
-Main variables
+## Main variables
 * $max_train_epochs = ระบุจำนวน epochs ที่จะให้ model save ได้สูงสุดเท่าไร
 * $max_train_steps = ระบุจำนวน steps ที่จะให้ model save steps สูงสุดเท่าไร
 * $train_batch_size = ระบุจำนวน batch ที่จะฝึกฝน ระบุมากจะเร็วขึ้นแต่จะทำให้ Vram จะใช้มากขึ้น 
@@ -36,7 +36,7 @@ Main variables
 * $save_every_n_steps = ให้โมเดลนี้ save ทุกๆกี่ steps 
 * $save_last_n_steps = ไม่ต้องสนใจ
 
-#State
+## State
 * $save_state = หากระบุ SD-scripts นั้นจะทำการเก็บพารามิเตอร์ทุกอย่างไว้ในไฟล์ 
 > ข้อดีคือความคลาดเคลื่อนจะน้อยหากฝึกฝนซ้ำเมื่อเทียบกับ network_weights
 > ข้อเสียคือ จะใช้พื้นที่อย่างมาก 1.5GB ขึ้นไปต่อการ save ไว้
